@@ -1,0 +1,25 @@
+body { background-color: aquamarine;}
+
+h1 { text-align:left; 
+    color: red;}
+
+ul, p { font-Family:arial,verdana; 
+    color: blue;}
+
+a { color: green;
+    text-decoration: none;}
+
+.Internet { font-size: 20px; 
+    font-weight: bold;}
+
+.Web { font-size: 20px; 
+    font-weight: bold;}
+
+Mark { background-color: black; 
+    color: white;}
+
+.contenido { padding-left: 0px;
+
+}
+
+
